@@ -1,4 +1,4 @@
-package com.vehicle.servicecenter.controller.dtoreq;
+package com.vehicle.servicecenter.dto.dtoreq;
 
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;

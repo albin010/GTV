@@ -1,4 +1,4 @@
-package com.vehicle.servicecenter.controller.dtores;
+package com.vehicle.servicecenter.dto.dtores;
 
 import com.vehicle.servicecenter.entity.AdminFD;
 import lombok.AllArgsConstructor;
@@ -15,12 +15,4 @@ public class AdminFDResponse {
     private Long adminId;
     private String name;
     private String email;
-
-    public static AdminFDResponse fromEntity(AdminFD entity) {
-        return new AdminFDResponse(
-                AdminFD.getAdminId(),
-                AdminFD.getName(),
-                AdminFD.getEmail()
-        );
-    }
 }
