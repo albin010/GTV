@@ -33,7 +33,7 @@ public class JobCardStatusLog {
 
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "changed_by_user_id", nullable = false)
-    private User changedBy;
+    private AdminFD changedBy;
 
     @Column(length = 255)
     private String remarks;

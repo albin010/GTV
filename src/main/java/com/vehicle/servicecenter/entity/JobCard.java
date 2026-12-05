@@ -34,7 +34,7 @@ public class JobCard {
 
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "created_by_user_id", nullable = false)
-    private User createdBy;
+    private AdminFD createdBy;
 
     @Enumerated(EnumType.STRING)
     @Column(nullable = false, length = 20)
